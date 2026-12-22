@@ -16,7 +16,7 @@ Shopify Partner · Top Rated Plus on Upwork with 100% Job Success
 
 | Repo | What is inside |
 |---|---|
-| [shopify-liquid-recipes](https://github.com/mdkaspianfuad-rgb/shopify-liquid-recipes) | 30 copy-and-paste sections, snippets, speed fixes and Shopify Functions from my blog, each with install steps |
+| [shopify-liquid-recipes](https://github.com/mdkaspianfuad-rgb/shopify-liquid-recipes) | 43 copy-and-paste sections, snippets, speed fixes, structured data and Shopify Functions from my blog, each with install steps |
 | [shopify-breadcrumbs](https://github.com/mdkaspianfuad-rgb/shopify-breadcrumbs) | Metafield-driven breadcrumbs with BreadcrumbList structured data, as a section for Dawn themes and a block for Horizon themes |
 | [shopify-cro-snippets](https://github.com/mdkaspianfuad-rgb/shopify-cro-snippets) | Free-shipping progress bar, mobile sticky add-to-cart bar and a responsive image that does not shift the layout |
 
