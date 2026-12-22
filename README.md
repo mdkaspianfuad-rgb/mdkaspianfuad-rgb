@@ -16,7 +16,8 @@ Shopify Liquid, JavaScript, CSS, Shopify Plus, metafields and metaobjects, WordP
 
 ## Code here
 
-- `shopify-cro-snippets`: small, dependency-free Liquid and vanilla JS pieces I reuse for conversion work (a free-shipping progress bar, a sticky add-to-cart bar, layout-shift-safe responsive images).
+- [`shopify-breadcrumbs`](https://github.com/mdkaspianfuad-rgb/shopify-breadcrumbs): metafield-driven breadcrumbs with BreadcrumbList structured data, as a section for Dawn themes and a block for Horizon themes.
+- [`shopify-cro-snippets`](https://github.com/mdkaspianfuad-rgb/shopify-cro-snippets): small, dependency-free Liquid and vanilla JS pieces I reuse for conversion work (a free-shipping progress bar, a sticky add-to-cart bar, layout-shift-safe responsive images).
 
 ## Contact
 
